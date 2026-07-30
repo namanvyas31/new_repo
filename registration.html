@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wedding Zone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Wedding Zone</h1>
+
+<a href="#">Home</a> |
+<a href="#">Registration</a> |
+<a href="#">Login</a>
+
+<h2>Wedding Registration Form</h2>
+
+<form action="thankyou.html" onsubmit="return validate()">
+
+First Name:
+<input type="text" id="fname" required><br><br>
+
+Last Name:
+<input type="text" id="lname" required><br><br>
+
+Mobile:
+<input type="text" id="mobile" required><br><br>
+
+Email:
+<input type="text" id="email" required><br><br>
+
+Password:
+<input type="password" id="password" required><br><br>
+
+Age:
+<input type="number" id="age" required><br><br>
+
+Gender:
+<input type="radio" name="g">Bride
+<input type="radio" name="g">Groom
+<br><br>
+
+Events:
+<input type="checkbox">Mehendi
+<input type="checkbox">Reception
+<input type="checkbox">Wedding
+<br><br>
+
+<input type="submit" value="Register">
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
